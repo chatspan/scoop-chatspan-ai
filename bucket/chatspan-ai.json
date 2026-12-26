@@ -6,7 +6,7 @@
         "identifier": "Proprietary",
         "url": "https://chatspanai.com/licence.txt"
     },
-    "notes": "License is PolyForm Strict 1.0.0 (source-available, noncommercial, unmodified use only). Chats and settings live in %LOCALAPPDATA%\\ChatSpanAI.",
+    "notes": "Free for noncommercial use (PolyForm Strict 1.0.0). Chats and settings live in %LOCALAPPDATA%\\ChatSpanAI.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/shifulegend/chatspan-ai/releases/download/v0.1.0b8/ChatSpan-AI-Setup.exe",
