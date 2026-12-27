@@ -1,5 +1,5 @@
 {
-    "version": "0.1.0b8",
+    "version": "0.1.0b9",
     "description": "Chat app for any OpenAI-compatible model that keeps long chats going without forgetting (beta).",
     "homepage": "https://chatspanai.com/",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Free for noncommercial use (PolyForm Strict 1.0.0). Chats and settings live in %LOCALAPPDATA%\\ChatSpanAI.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chatspan/chatspan-ai/releases/download/v0.1.0b8/ChatSpan-AI-Setup.exe",
-            "hash": "62192edc148f70964caf5776853f0a638ac7f3fc18c858360e282b5faacdaea5"
+            "url": "https://github.com/chatspan/chatspan-ai/releases/download/v0.1.0b9/ChatSpan-AI-Setup.exe",
+            "hash": "2bd00a961b7d907edab599ae8b405ba731d654ab73f21df829655e33237fc268"
         }
     },
     "innosetup": true,
