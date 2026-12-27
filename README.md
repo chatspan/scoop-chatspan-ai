@@ -1,7 +1,7 @@
 # Scoop bucket for ChatSpan AI
 
 ```
-scoop bucket add chatspan-ai https://github.com/shifulegend/scoop-chatspan-ai
+scoop bucket add chatspan-ai https://github.com/chatspan/scoop-chatspan-ai
 scoop install chatspan-ai/chatspan-ai
 ```
 

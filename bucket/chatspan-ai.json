@@ -9,7 +9,7 @@
     "notes": "Free for noncommercial use (PolyForm Strict 1.0.0). Chats and settings live in %LOCALAPPDATA%\\ChatSpanAI.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shifulegend/chatspan-ai/releases/download/v0.1.0b8/ChatSpan-AI-Setup.exe",
+            "url": "https://github.com/chatspan/chatspan-ai/releases/download/v0.1.0b8/ChatSpan-AI-Setup.exe",
             "hash": "62192edc148f70964caf5776853f0a638ac7f3fc18c858360e282b5faacdaea5"
         }
     },
@@ -21,17 +21,17 @@
         ]
     ],
     "checkver": {
-        "github": "https://github.com/shifulegend/chatspan-ai",
+        "github": "https://github.com/chatspan/chatspan-ai",
         "regex": "tag/v([\\w.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/shifulegend/chatspan-ai/releases/download/v$version/ChatSpan-AI-Setup.exe"
+                "url": "https://github.com/chatspan/chatspan-ai/releases/download/v$version/ChatSpan-AI-Setup.exe"
             }
         },
         "hash": {
-            "url": "https://github.com/shifulegend/chatspan-ai/releases/download/v$version/SHA256SUMS.txt",
+            "url": "https://github.com/chatspan/chatspan-ai/releases/download/v$version/SHA256SUMS.txt",
             "regex": "$sha256\\s+ChatSpan-AI-Setup\\.exe"
         }
     }
